@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+#rete {
+    width: 100vw;
+    height: 100vh;
+}
+
+.node {
+    background: #fff;
+    border: 2px solid #000;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.node .title {
+    font-weight: bold;
+}
+
+.node .summary {
+
+    font-size: 0.8em;
+
+    margin-top: 5px;
+
+}
+
+
+
+.node.action {
+
+    background-color: #ffdddd;
+
+}
+
+
+
+.node.reducer {
+
+    background-color: #ddffdd;
+
+}
+
+
+
+.node.effect {
+
+    background-color: #ddddff;
+
+}
+
+
+
+.node.selector {
+
+    background-color: #ffffdd;
+
+}
